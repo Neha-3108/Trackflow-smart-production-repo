@@ -1,0 +1,224 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --tf-ivory: #f7f5ef;
+  --tf-sage: #e8f0e8;
+  --tf-mist: #dfecf3;
+  --tf-eucalyptus: #b8cdbb;
+  --tf-forest: #34483f;
+  --tf-forest-deep: #25352e;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #f7f5ef;
+    background-image:
+      radial-gradient(at 0% 0%, rgba(223, 236, 243, 0.72) 0px, transparent 52%),
+      radial-gradient(at 100% 0%, rgba(232, 240, 232, 0.75) 0px, transparent 50%),
+      radial-gradient(at 55% 100%, rgba(184, 205, 187, 0.25) 0px, transparent 55%);
+    background-attachment: fixed;
+    color: #34483f;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Soft architectural glass surfaces */
+.tf-glass {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.tf-glass-sage {
+  background: rgba(232, 240, 232, 0.78);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.tf-glass-dark {
+  background: rgba(37, 53, 46, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+@keyframes tf-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tf-welcome-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tf-enter {
+  animation: tf-fade-up 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.tf-welcome-title {
+  animation: tf-welcome-rise 520ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.tf-welcome-quote {
+  animation: tf-welcome-rise 680ms 120ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.tf-welcome-cta {
+  animation: tf-welcome-rise 680ms 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.tf-card {
+  box-shadow: 0 4px 20px -8px rgba(52, 72, 63, 0.08);
+  transition:
+    transform 190ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 190ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 190ms ease;
+}
+
+.tf-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px -12px rgba(52, 72, 63, 0.16);
+}
+
+.tf-btn {
+  transition:
+    transform 150ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.tf-btn:active {
+  transform: scale(0.98);
+}
+
+/* Subtle periodic bell ring when unread alerts exist */
+@keyframes tf-bell-ring {
+  0%, 72%, 100% {
+    transform: rotate(0deg);
+  }
+  76% {
+    transform: rotate(14deg);
+  }
+  80% {
+    transform: rotate(-12deg);
+  }
+  84% {
+    transform: rotate(9deg);
+  }
+  88% {
+    transform: rotate(-6deg);
+  }
+  92% {
+    transform: rotate(3deg);
+  }
+}
+
+.tf-bell-alert {
+  transform-origin: 50% 4px;
+  animation: tf-bell-ring 4.2s ease-in-out infinite;
+}
+
+/* Animated pipeline and welcome screen connector flow */
+@keyframes tf-flow-dash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.tf-flow-line {
+  stroke-dasharray: 6 6;
+  animation: tf-flow-dash 1.3s linear infinite;
+}
+
+@keyframes tf-line-sweep {
+  0% {
+    stroke-dashoffset: 320;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.tf-forecast-draw {
+  stroke-dasharray: 320;
+  animation: tf-line-sweep 2.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes tf-particle-drift {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translateY(-8px) translateX(6px);
+    opacity: 0.9;
+  }
+}
+
+.tf-particle {
+  animation: tf-particle-drift 5.5s ease-in-out infinite;
+}
+
+/* Animated progress bar stripe */
+@keyframes tf-progress-shift {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(200%);
+  }
+}
+
+.tf-progress-sheen {
+  animation: tf-progress-shift 2.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* Respect user reduced-motion preferences across all CSS animations */
+@media (prefers-reduced-motion: reduce) {
+  .tf-enter,
+  .tf-welcome-title,
+  .tf-welcome-quote,
+  .tf-welcome-cta,
+  .tf-bell-alert,
+  .tf-flow-line,
+  .tf-forecast-draw,
+  .tf-particle,
+  .tf-progress-sheen {
+    animation: none !important;
+  }
+
+  .tf-card,
+  .tf-card:hover,
+  .tf-btn,
+  .tf-btn:active {
+    transition: none !important;
+    transform: none !important;
+  }
+}

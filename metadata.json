@@ -1,0 +1,6 @@
+{
+  "name": "TrackFlow",
+  "description": "Smart Demand Forecasting & Production Planning for Multi-Branch Manufacturing",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

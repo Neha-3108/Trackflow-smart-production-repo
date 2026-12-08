@@ -1,0 +1,151 @@
+Date,Branch Name,Product Name,Sales Quantity,Demand Quantity,Production Quantity,Available Inventory,Storage Capacity
+2026-12-07,Ahmedabad Unit,CNC Spindle Bearing,38,38,45,640,3600
+2026-12-07,Ahmedabad Unit,Heavy-Duty Gearbox,16,16,18,280,3600
+2026-12-07,Ahmedabad Unit,Hydraulic Valve Assembly,42,42,55,1180,3600
+2026-12-07,Ahmedabad Unit,Industrial Servo Motor,27,27,26,540,3600
+2026-12-07,Ahmedabad Unit,Smart PLC Controller,24,24,22,330,3600
+2026-12-07,Ahmedabad Unit,Thermal Cooling Unit,26,26,35,410,3600
+2026-12-07,Bengaluru Facility,CNC Spindle Bearing,49,49,49,740,4400
+2026-12-07,Bengaluru Facility,Heavy-Duty Gearbox,24,24,23,340,4400
+2026-12-07,Bengaluru Facility,Hydraulic Valve Assembly,30,32,25,180,4400
+2026-12-07,Bengaluru Facility,Industrial Servo Motor,40,42,35,210,4400
+2026-12-07,Bengaluru Facility,Smart PLC Controller,45,48,37,175,4400
+2026-12-07,Bengaluru Facility,Thermal Cooling Unit,34,36,29,165,4400
+2026-12-07,Chennai Hub,CNC Spindle Bearing,57,60,47,220,4000
+2026-12-07,Chennai Hub,Heavy-Duty Gearbox,26,27,21,120,4000
+2026-12-07,Chennai Hub,Hydraulic Valve Assembly,36,37,33,410,4000
+2026-12-07,Chennai Hub,Industrial Servo Motor,44,47,34,160,4000
+2026-12-07,Chennai Hub,Smart PLC Controller,38,40,27,140,4000
+2026-12-07,Chennai Hub,Thermal Cooling Unit,32,32,38,720,4000
+2026-12-07,Noida Assembly,CNC Spindle Bearing,42,42,57,980,3800
+2026-12-07,Noida Assembly,Heavy-Duty Gearbox,17,18,14,155,3800
+2026-12-07,Noida Assembly,Hydraulic Valve Assembly,30,30,31,510,3800
+2026-12-07,Noida Assembly,Industrial Servo Motor,28,28,29,490,3800
+2026-12-07,Noida Assembly,Smart PLC Controller,33,33,33,460,3800
+2026-12-07,Noida Assembly,Thermal Cooling Unit,36,36,37,540,3800
+2026-12-07,Pune Plant,CNC Spindle Bearing,53,53,56,690,5200
+2026-12-07,Pune Plant,Heavy-Duty Gearbox,20,20,27,680,5200
+2026-12-07,Pune Plant,Hydraulic Valve Assembly,37,37,42,780,5200
+2026-12-07,Pune Plant,Industrial Servo Motor,32,32,46,1420,5200
+2026-12-07,Pune Plant,Smart PLC Controller,29,29,36,890,5200
+2026-12-07,Pune Plant,Thermal Cooling Unit,24,24,24,310,5200
+2026-12-06,Ahmedabad Unit,CNC Spindle Bearing,24,24,31,1262,3600
+2026-12-06,Ahmedabad Unit,Heavy-Duty Gearbox,11,11,11,376,3600
+2026-12-06,Ahmedabad Unit,Hydraulic Valve Assembly,33,33,44,2158,3600
+2026-12-06,Ahmedabad Unit,Industrial Servo Motor,18,18,18,547,3600
+2026-12-06,Ahmedabad Unit,Smart PLC Controller,16,16,17,276,3600
+2026-12-06,Ahmedabad Unit,Thermal Cooling Unit,19,19,24,935,3600
+2026-12-06,Bengaluru Facility,CNC Spindle Bearing,34,34,36,830,4400
+2026-12-06,Bengaluru Facility,Heavy-Duty Gearbox,16,16,16,208,4400
+2026-12-06,Bengaluru Facility,Hydraulic Valve Assembly,23,24,17,30,4400
+2026-12-06,Bengaluru Facility,Industrial Servo Motor,25,26,21,30,4400
+2026-12-06,Bengaluru Facility,Smart PLC Controller,28,29,24,30,4400
+2026-12-06,Bengaluru Facility,Thermal Cooling Unit,27,28,21,30,4400
+2026-12-06,Chennai Hub,CNC Spindle Bearing,38,40,28,30,4000
+2026-12-06,Chennai Hub,Heavy-Duty Gearbox,18,19,15,30,4000
+2026-12-06,Chennai Hub,Hydraulic Valve Assembly,25,25,23,148,4000
+2026-12-06,Chennai Hub,Industrial Servo Motor,34,36,24,30,4000
+2026-12-06,Chennai Hub,Smart PLC Controller,26,27,18,30,4000
+2026-12-06,Chennai Hub,Thermal Cooling Unit,22,22,24,1028,4000
+2026-12-06,Noida Assembly,CNC Spindle Bearing,30,30,37,1770,3800
+2026-12-06,Noida Assembly,Heavy-Duty Gearbox,13,14,13,30,3800
+2026-12-06,Noida Assembly,Hydraulic Valve Assembly,23,23,24,483,3800
+2026-12-06,Noida Assembly,Industrial Servo Motor,20,20,19,377,3800
+2026-12-06,Noida Assembly,Smart PLC Controller,20,20,20,527,3800
+2026-12-06,Noida Assembly,Thermal Cooling Unit,26,26,29,663,3800
+2026-12-06,Pune Plant,CNC Spindle Bearing,37,37,39,657,5200
+2026-12-06,Pune Plant,Heavy-Duty Gearbox,13,13,19,1204,5200
+2026-12-06,Pune Plant,Hydraulic Valve Assembly,26,26,28,1137,5200
+2026-12-06,Pune Plant,Industrial Servo Motor,20,20,28,2104,5200
+2026-12-06,Pune Plant,Smart PLC Controller,22,22,29,1403,5200
+2026-12-06,Pune Plant,Thermal Cooling Unit,17,17,17,197,5200
+2026-12-05,Ahmedabad Unit,CNC Spindle Bearing,31,31,36,1255,3600
+2026-12-05,Ahmedabad Unit,Heavy-Duty Gearbox,12,12,14,376,3600
+2026-12-05,Ahmedabad Unit,Hydraulic Valve Assembly,38,38,52,2147,3600
+2026-12-05,Ahmedabad Unit,Industrial Servo Motor,23,23,23,547,3600
+2026-12-05,Ahmedabad Unit,Smart PLC Controller,18,18,17,275,3600
+2026-12-05,Ahmedabad Unit,Thermal Cooling Unit,22,22,28,930,3600
+2026-12-05,Bengaluru Facility,CNC Spindle Bearing,39,39,38,828,4400
+2026-12-05,Bengaluru Facility,Heavy-Duty Gearbox,17,17,17,208,4400
+2026-12-05,Bengaluru Facility,Hydraulic Valve Assembly,25,26,19,30,4400
+2026-12-05,Bengaluru Facility,Industrial Servo Motor,34,36,29,30,4400
+2026-12-05,Bengaluru Facility,Smart PLC Controller,37,39,28,30,4400
+2026-12-05,Bengaluru Facility,Thermal Cooling Unit,29,31,25,30,4400
+2026-12-05,Chennai Hub,CNC Spindle Bearing,41,43,32,30,4000
+2026-12-05,Chennai Hub,Heavy-Duty Gearbox,22,23,17,30,4000
+2026-12-05,Chennai Hub,Hydraulic Valve Assembly,31,31,28,150,4000
+2026-12-05,Chennai Hub,Industrial Servo Motor,40,42,26,30,4000
+2026-12-05,Chennai Hub,Smart PLC Controller,30,32,24,30,4000
+2026-12-05,Chennai Hub,Thermal Cooling Unit,28,28,33,1026,4000
+2026-12-05,Noida Assembly,CNC Spindle Bearing,32,32,39,1763,3800
+2026-12-05,Noida Assembly,Heavy-Duty Gearbox,16,17,14,30,3800
+2026-12-05,Noida Assembly,Hydraulic Valve Assembly,24,24,26,482,3800
+2026-12-05,Noida Assembly,Industrial Servo Motor,24,24,24,378,3800
+2026-12-05,Noida Assembly,Smart PLC Controller,26,26,27,527,3800
+2026-12-05,Noida Assembly,Thermal Cooling Unit,27,27,31,660,3800
+2026-12-05,Pune Plant,CNC Spindle Bearing,43,43,41,655,5200
+2026-12-05,Pune Plant,Heavy-Duty Gearbox,16,16,23,1198,5200
+2026-12-05,Pune Plant,Hydraulic Valve Assembly,31,31,36,1135,5200
+2026-12-05,Pune Plant,Industrial Servo Motor,26,26,37,2096,5200
+2026-12-05,Pune Plant,Smart PLC Controller,24,24,29,1396,5200
+2026-12-05,Pune Plant,Thermal Cooling Unit,20,20,19,197,5200
+2026-12-04,Ahmedabad Unit,CNC Spindle Bearing,38,38,46,1250,3600
+2026-12-04,Ahmedabad Unit,Heavy-Duty Gearbox,14,14,15,374,3600
+2026-12-04,Ahmedabad Unit,Hydraulic Valve Assembly,42,42,59,2133,3600
+2026-12-04,Ahmedabad Unit,Industrial Servo Motor,27,27,29,547,3600
+2026-12-04,Ahmedabad Unit,Smart PLC Controller,23,23,24,276,3600
+2026-12-04,Ahmedabad Unit,Thermal Cooling Unit,27,27,32,924,3600
+2026-12-04,Bengaluru Facility,CNC Spindle Bearing,50,50,50,829,4400
+2026-12-04,Bengaluru Facility,Heavy-Duty Gearbox,24,24,21,208,4400
+2026-12-04,Bengaluru Facility,Hydraulic Valve Assembly,31,33,26,30,4400
+2026-12-04,Bengaluru Facility,Industrial Servo Motor,42,44,34,30,4400
+2026-12-04,Bengaluru Facility,Smart PLC Controller,44,47,39,30,4400
+2026-12-04,Bengaluru Facility,Thermal Cooling Unit,34,36,27,30,4400
+2026-12-04,Chennai Hub,CNC Spindle Bearing,55,58,40,30,4000
+2026-12-04,Chennai Hub,Heavy-Duty Gearbox,26,27,19,30,4000
+2026-12-04,Chennai Hub,Hydraulic Valve Assembly,37,38,32,153,4000
+2026-12-04,Chennai Hub,Industrial Servo Motor,50,53,36,30,4000
+2026-12-04,Chennai Hub,Smart PLC Controller,38,40,30,30,4000
+2026-12-04,Chennai Hub,Thermal Cooling Unit,32,32,39,1021,4000
+2026-12-04,Noida Assembly,CNC Spindle Bearing,45,45,57,1756,3800
+2026-12-04,Noida Assembly,Heavy-Duty Gearbox,19,20,16,30,3800
+2026-12-04,Noida Assembly,Hydraulic Valve Assembly,33,33,31,480,3800
+2026-12-04,Noida Assembly,Industrial Servo Motor,26,26,26,378,3800
+2026-12-04,Noida Assembly,Smart PLC Controller,29,29,29,526,3800
+2026-12-04,Noida Assembly,Thermal Cooling Unit,38,38,41,656,3800
+2026-12-04,Pune Plant,CNC Spindle Bearing,51,51,55,657,5200
+2026-12-04,Pune Plant,Heavy-Duty Gearbox,18,18,25,1191,5200
+2026-12-04,Pune Plant,Hydraulic Valve Assembly,40,40,46,1130,5200
+2026-12-04,Pune Plant,Industrial Servo Motor,32,32,41,2085,5200
+2026-12-04,Pune Plant,Smart PLC Controller,30,30,40,1391,5200
+2026-12-04,Pune Plant,Thermal Cooling Unit,26,26,26,198,5200
+2026-12-03,Ahmedabad Unit,CNC Spindle Bearing,39,39,45,1242,3600
+2026-12-03,Ahmedabad Unit,Heavy-Duty Gearbox,15,15,17,373,3600
+2026-12-03,Ahmedabad Unit,Hydraulic Valve Assembly,44,44,60,2116,3600
+2026-12-03,Ahmedabad Unit,Industrial Servo Motor,29,29,31,545,3600
+2026-12-03,Ahmedabad Unit,Smart PLC Controller,23,23,24,275,3600
+2026-12-03,Ahmedabad Unit,Thermal Cooling Unit,28,28,35,919,3600
+2026-12-03,Bengaluru Facility,CNC Spindle Bearing,49,49,52,829,4400
+2026-12-03,Bengaluru Facility,Heavy-Duty Gearbox,23,23,20,211,4400
+2026-12-03,Bengaluru Facility,Hydraulic Valve Assembly,35,37,27,30,4400
+2026-12-03,Bengaluru Facility,Industrial Servo Motor,38,40,33,30,4400
+2026-12-03,Bengaluru Facility,Smart PLC Controller,40,42,31,30,4400
+2026-12-03,Bengaluru Facility,Thermal Cooling Unit,37,39,31,30,4400
+2026-12-03,Chennai Hub,CNC Spindle Bearing,54,57,42,30,4000
+2026-12-03,Chennai Hub,Heavy-Duty Gearbox,25,26,19,30,4000
+2026-12-03,Chennai Hub,Hydraulic Valve Assembly,34,35,35,158,4000
+2026-12-03,Chennai Hub,Industrial Servo Motor,45,48,33,30,4000
+2026-12-03,Chennai Hub,Smart PLC Controller,40,42,31,30,4000
+2026-12-03,Chennai Hub,Thermal Cooling Unit,32,32,35,1014,4000
+2026-12-03,Noida Assembly,CNC Spindle Bearing,46,46,58,1744,3800
+2026-12-03,Noida Assembly,Heavy-Duty Gearbox,20,21,18,30,3800
+2026-12-03,Noida Assembly,Hydraulic Valve Assembly,33,33,32,482,3800
+2026-12-03,Noida Assembly,Industrial Servo Motor,26,26,26,378,3800
+2026-12-03,Noida Assembly,Smart PLC Controller,30,30,33,526,3800
+2026-12-03,Noida Assembly,Thermal Cooling Unit,37,37,37,653,3800
+2026-12-03,Pune Plant,CNC Spindle Bearing,55,55,59,653,5200
+2026-12-03,Pune Plant,Heavy-Duty Gearbox,19,19,28,1184,5200
+2026-12-03,Pune Plant,Hydraulic Valve Assembly,40,40,48,1124,5200
+2026-12-03,Pune Plant,Industrial Servo Motor,35,35,47,2076,5200
+2026-12-03,Pune Plant,Smart PLC Controller,27,27,34,1381,5200
+2026-12-03,Pune Plant,Thermal Cooling Unit,27,27,27,198,5200
