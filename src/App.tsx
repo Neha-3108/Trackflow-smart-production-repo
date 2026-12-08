@@ -23,6 +23,7 @@ import {
 } from 'lucide-react';
 import { AnimatePresence, motion, MotionConfig } from 'motion/react';
 import { apiFetch, setAuthToken } from './api.ts';
+import { getFallbackDemoUser } from './demoFallback.ts';
 import { BranchesModule } from './components/BranchesModule.tsx';
 import { DashboardModule } from './components/DashboardModule.tsx';
 import { DataUploadModule } from './components/DataUploadModule.tsx';
@@ -124,7 +125,11 @@ export default function App() {
     setCheckingAuth(true);
     enterDemoMode()
       .catch(() => {
-        if (active) setShowLoginModal(true);
+        if (active) {
+          setAuthToken('demo-local-fallback-token');
+          setUser(getFallbackDemoUser());
+          setShowLoginModal(false);
+        }
       })
       .finally(() => {
         if (active) setCheckingAuth(false);
